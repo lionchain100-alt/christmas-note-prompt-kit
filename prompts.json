@@ -1,0 +1,14 @@
+[
+  {"id":"memory-01","category":"memory","prompt":"What is one ordinary moment from this year that you still remember?"},
+  {"id":"memory-02","category":"memory","prompt":"Which tiny detail from a day together would you put in a time capsule?"},
+  {"id":"memory-03","category":"memory","prompt":"What song, place or snack reminds you of something we did?"},
+  {"id":"thanks-01","category":"thanks","prompt":"What is one small thing you appreciated but never mentioned?"},
+  {"id":"thanks-02","category":"thanks","prompt":"Which everyday habit of mine makes your day a little easier?"},
+  {"id":"thanks-03","category":"thanks","prompt":"What would you like to say thank you for before the year ends?"},
+  {"id":"future-01","category":"future","prompt":"What is one inexpensive thing we should do together next year?"},
+  {"id":"future-02","category":"future","prompt":"Which place nearby should we finally visit together?"},
+  {"id":"future-03","category":"future","prompt":"What small tradition would you like us to keep?"},
+  {"id":"playful-01","category":"playful","prompt":"Make one ridiculous prediction for our next Christmas."},
+  {"id":"playful-02","category":"playful","prompt":"If our year had a very silly title, what would it be?"},
+  {"id":"playful-03","category":"playful","prompt":"Invent an imaginary award for a moment we shared."}
+]
